@@ -20,5 +20,5 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-The TMLR review data on the full branch (skills/research-paper-writing/assets/tmlr_reviews_full.db)
+The TMLR review data in skills/research-paper-writing/assets/tmlr_reviews_full.db
 was collected from OpenReview and is not covered by this license.

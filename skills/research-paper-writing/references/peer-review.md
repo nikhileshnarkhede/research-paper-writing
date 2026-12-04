@@ -171,11 +171,13 @@ Mock referee report, step by step:
    - Broader impact concerns (`references/tmlr.md`, "Review form").
 5. Rules for the mock reviewer: every comment specific and located; a claim that something is not new names the earlier
    paper (M2.15); ask only for what the claims need (section 4); name strengths as well as weaknesses; neutral wording
-   about the paper, not the author (M2.9); no softening and no invented defences. Titles and forum ids of published papers may be given as pointers; a reference recalled from memory is marked "verify before citing".
+   about the paper, not the author (M2.9); no softening and no invented defences. Titles and forum ids from the
+   bundled database may be given as pointers; a reference recalled from memory is marked "verify before citing".
 6. Compare the mock summary with the message the author intends. Any difference is fixed first: clarify the text where
    the evidence carries the intended message; where it does not, add the evidence or narrow the claim (section 4).
-7. Calibrate against real reviews: read published OpenReview reviews of similar papers and what their editors
-   wrote. Look for three things: which kinds of
+7. Calibrate against real reviews, in at most two runs:
+   `python scripts/sample_reviews.py --title <topic words> --all-words --claims no` prints excerpts of real TMLR
+   reviews of similar papers, and `--decisions` prints what editors wrote. Look for three things: which kinds of
    request recur, how requests are located and worded, and which ones reviewers call critical. Never copy the
    excerpts. For another venue, read published review files of similar papers where the venue or a neighbouring one
    publishes them (the course names eLife, F1000Research, some BMC journals, Nature Communications, EGU journals and
@@ -249,7 +251,7 @@ What else the course says, each with this skill's reading:
   conflict scenarios, M3.3).
   So: after a rejection, fix what the reports found before sending the paper anywhere else.
 
-The TMLR-specific playbook is section 8 of
+The TMLR-specific playbook, with what the review database shows, is section 8 of
 `references/reality-and-topic-selection.md`.
 
 ## 7. Ethics and integrity that touch the author

@@ -2,8 +2,13 @@
 
 Built from a database of 1,026 real TMLR papers (619 accepted, 407 rejected, 4,197 reviews, every editor decision; 687 topic-relevant) in
 calibration, uncertainty, selective prediction, conformal prediction, cascades and LLM evaluation, plus TMLR's own
-2026 policies. The database itself is only in
-the full branch of this skill on GitHub; this text-only edition keeps the findings.
+2026 policies. Database: assets/ in this skill
+  - tmlr_reviews_full.db (USE THIS): SQLite, 1,026 papers. Tables `papers` (forum, title, outcome, length, decision,
+    decision_claims, decision_audience, n_reviews, n_claims_no, n_aud_no, ptype, llm, topic, batch) and `reviews`
+    (forum, claims, audience, requested, strengths_weaknesses).
+  - tmlr_papers_full_summary.csv: one row per paper (1,026 rows + header).
+  - Sources: tmlr_reviews_254_papers.json (batch 1), tmlr_reviews_batch2.json, tmlr_reviews_batch3.json.
+  - Superseded (254-paper version): tmlr_reviews.db, tmlr_papers_summary.csv. Do not cite their numbers.
 Theme counts are keyword-based and approximate.
 
 ## 1. The lesson that created this file
@@ -34,8 +39,9 @@ desk-rejected within a day. The causes were knowable in advance: product-specifi
 - Sampling caveat: all rejected papers found were downloaded, but accepted papers were partly selected by topic
   keywords, so rejection rates by subgroup are approximate. Within-group statistics (verdict rates) are robust.
 - Counting caveat (2 Dec 2026; the older figures here and in tmlr.md were NOT changed): the "4,197 reviews" of the
-  header and of this section's heading are rows; 3,171 carry text and 3,032 carry yes/no answers. Review-level shares below use the answered basis, with per-row
-  shares in brackets; quote the answered basis and say so: claims "No"
+  header and of this section's heading are rows; 3,171 carry text and 3,032 carry yes/no answers. Paper-level figures
+  come from `scripts/analyze_tmlr_db.py`; its review-level shares are per row. For review-level shares on the answered
+  basis run `python scripts/sample_reviews.py --shares` (it prints both bases), quote that basis and say so: claims "No"
   28% of accepted-paper reviews and 55% of rejected (per row 20% and 40%); audience "No" 3% and 14% (per row 2% and
   10%). Papers with any claims "No": 57% of accepted (60% of those with an answered review), 85% of rejected (89%).
 
@@ -70,9 +76,10 @@ desk-rejected within a day. The causes were knowable in advance: product-specifi
 Desk rejection can never be guaranteed away (an editor decides), so never promise it. Instead, do NOT recommend
 submitting until ALL six pass, and say plainly which ones fail:
 1. Desk-reject gate (Section 4): all 7 items pass.
-2. Mock desk review: compare the title, abstract and first two pages with accepted and rejected TMLR papers; list every weakness an editor would see in a 2-minute read.
-   Find the closest
-   accepted and rejected titles on OpenReview and read their editors' decisions.
+2. Mock desk review: compare the title, abstract and first two pages with accepted and rejected papers in
+   tmlr_reviews_full.db; list every weakness an editor would see in a 2-minute read.
+   List the closest titles with `python scripts/sample_reviews.py --titles --title <words> --all-words -n 50` and
+   their editors' decisions with `--decisions` in place of `--titles` (the database stores no abstracts).
 3. Independent human reader (e.g. a professor) reads ONLY pages 1-2 and states the general lesson and the technical
    contribution in one sentence each. If either is unclear, stop and fix.
 4. Oral defence: ask the author hard technical questions on every section (TMLR EiCs interviewed desk-reject
@@ -151,6 +158,34 @@ is only publishable if the result is positive fails this test: say so before wor
 - After a rejection: do NOT reveal the authors' names on the rejected OpenReview submission while a revised version is
   still possible; revealing them closes that route (`references/tmlr.md`, After a rejection).
 
-## 8b. The database
-The review database and the scripts that query it are only in the full branch of this skill on GitHub. In this
-edition, use the figures written above and say they come from the October 2026 snapshot.
+## 8b. Which database copy to use (rule)
+- Live copy (may be newer): your own updated copy of tmlr_reviews_full.db, if you keep one. Copy it into the
+  sandbox, then query.
+- Bundled snapshot (always available): assets/tmlr_reviews_full.db inside this skill (1,026 papers, Oct 2026).
+- Use the live copy when accessible; otherwise the snapshot. Always say which copy was used.
+- Recompute numbers with scripts/analyze_tmlr_db.py instead of retyping figures; if the live copy has more papers than
+  the snapshot, report what changed and update this file and the bundled snapshot.
+
+## 9. How to query or extend the database
+Query (copy the .db into the sandbox with the Filesystem copy tool, then sqlite3/pandas):
+  SELECT outcome, COUNT(*) FROM papers WHERE topic=1 GROUP BY outcome;
+  SELECT title, decision_claims FROM papers WHERE outcome='rejected' AND title LIKE '%calibrat%';
+Read real review excerpts, list titles or print shares (read-only, repeatable with --seed; all options: --help):
+  python scripts/sample_reviews.py --title calibrat --claims no -n 5   # how a "No" on claims is argued
+  python scripts/sample_reviews.py --title conformal --decisions --outcome rejected   # what editors wrote
+  python scripts/sample_reviews.py --titles --title selective prediction --all-words   # papers with both title words
+  python scripts/sample_reviews.py --shares   # "No" shares on claims and audience, per row and per answered review
+Use the excerpts to calibrate a mock referee report or a reply; never paste them, and never present one as a review of
+the author's own paper.
+Extend (worked Oct 2026):
+  1. Playwright MCP: navigate to https://api2.openreview.net/notes?forum=<any id>; wait ~20 s for the Cloudflare check
+     to clear. If it shows an INTERACTIVE check, stop and ask the user to complete it or sign in (never bypass it).
+  2. Search: api2.openreview.net/notes/search?term=<t>&group=TMLR&limit=50&offset=<0,50,..>&source=forum; keep notes
+     whose content.venue is "Accepted by TMLR" or "Rejected by TMLR" (desk rejections are not public).
+  3. Download: api2.openreview.net/notes?forum=<id>; take Submission, Decision and Review notes. Sequential, ~1 s apart;
+     on 429 wait; on 403 the clearance expired (about every 85-90 requests): re-navigate and wait. Keep progress in
+     localStorage and keep each tool call under ~4 minutes (about 80 papers).
+  4. Save with browser_evaluate(filename=...): files land in the Claude Desktop app folder
+     (the version changes on updates; trigger a disallowed-path error to see the current root). The user copies
+     them next to the live copy.
+  5. Merge into tmlr_reviews_full.db (deduplicate by forum), re-run the analysis, and report any finding that changes.

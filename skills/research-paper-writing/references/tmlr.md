@@ -99,7 +99,7 @@ author to re-read before submitting. The review form has no "comments to the edi
   an Official Recommendation (accept, leaning accept, leaning reject, reject, plus certifications). OpenReview's test
   configuration (not the live form, which sat behind a bot check on 2 Dec 2026 and wins where it differs) uses those two
   names, with a yes/no and an explanation field for each, an optional field for additional comments and no separate
-  strengths-and-weaknesses box; older TMLR reviews have one (the guide listed it until Jul 2025).
+  strengths-and-weaknesses box; older reviews in the bundled database have one (the guide listed it until Jul 2025).
 - Timeline: reviews due after 2 weeks (main content up to 12 pages) or 4 weeks (longer); discussion 2 to 4 weeks;
   authors are strongly advised to respond and revise within 2 weeks of the third review, and should generally not expect
   an extension (FAQ). Reviewers can file recommendations 2 to 4 weeks after the third review (AE guide; reviewer guide:
@@ -160,5 +160,7 @@ author to re-read before submitting. The review form has no "comments to the edi
 - This skill's reading: the oral-defence item of the HARD STOP matters more, not less, and every author needs a true,
   specific answer to "why this paper, in your research agenda" before submission.
 
-## Paper database
-The authoritative TMLR base rates are in references/reality-and-topic-selection.md.
+## Paper database (current)
+assets/tmlr_reviews_full.db: 1,026 TMLR papers (619 accepted, 407 rejected, 4,197 reviews).
+The authoritative numbers and corrections are in references/reality-and-topic-selection.md; earlier 254-paper figures
+in this file (e.g. "LLM papers ~35% rejected", "theory 6 of 6 rejected") are superseded and must not be repeated.

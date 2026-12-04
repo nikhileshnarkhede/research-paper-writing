@@ -1,4 +1,4 @@
-# research-paper-writing (text-only edition)
+# research-paper-writing
 
 A Claude skill for writing research papers one paragraph at a time. For each paragraph it explains what the paragraph is for, drafts the LaTeX, links each claim and number to its source, and checks that you can explain and defend the text yourself.
 
@@ -16,4 +16,6 @@ Install the plugin, then work on your paper as usual. The skill starts when you 
 
 ## Setup
 
-No setup is needed. This edition has no scripts and no database, so the TMLR venue statistics and review sampling are not included. The full version, with the database and scripts, is on the `full` branch of https://github.com/nikhileshnarkhede/research-paper-writing.
+This is the full version, on the `full` branch. It includes a TMLR review database (`skills/research-paper-writing/assets/tmlr_reviews_full.db`) and Python scripts that query it. The `main` branch holds the text-only edition listed in the plugin directory.
+
+Writing and review need no setup. Reference notes are in `skills/research-paper-writing/references/`.

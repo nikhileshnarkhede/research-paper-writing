@@ -171,8 +171,10 @@ the review, the decision is the editor's (M1.7); a reviewer who feels biased can
   reviewer, in which case start from that reviewer's comments and check whether they were addressed (M4.3).
 - Check that everything needed is there: methods in full, data, code, supplementary files. Ask the editor for what is
   missing. Without it, a reviewer is entitled not to review (M2.2, M2.13).
-- Published reports are good models (M2.2, M2.15). For a TMLR review under rule 4, Claude can read published OpenReview reviews of similar papers to see how real
-  reviews argue a "No". Describe the patterns in your own words and paste no excerpt into a reply or a report.
+- Published reports are good models (M2.2, M2.15). For a TMLR review under rule 4, Claude can run
+  `python scripts/sample_reviews.py --title <topic word> --claims no -n 5` to see how real reviews argue a "No" (the
+  other filters are listed by `--help`). Describe the patterns in your own words, paste no excerpt into a reply or a
+  report, and say which copy of the database was used (the first line of the output names it).
 
 ## 4. Reading and judging
 Use the reading sequence in section 2 of `references/peer-review.md` and the "Reviewer checks" in

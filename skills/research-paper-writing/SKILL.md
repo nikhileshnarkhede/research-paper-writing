@@ -1,6 +1,6 @@
 ---
 name: "research-paper-writing"
-description: Write, revise or review research-paper text paragraph by paragraph with traceable evidence, correct citations and venue rules (TMLR/arXiv LaTeX by default); check the user's own paper as a referee would (reviewer's-eye pass, mock referee report); draft replies to its reviewers; and guide the user when refereeing someone else's manuscript. Use this skill whenever the user is drafting or editing any part of an academic paper (abstract, introduction, related work, method, results, discussion, limitations, captions, appendix), asks to "go para by para", mentions TMLR, arXiv, OpenReview, natbib, \citet/\citep, a paper's peer review or its reviewers, a rebuttal or response letter, a desk rejection or resubmitting a paper, wants a paper checked as a referee would before submitting, has been invited to review a manuscript or is writing a referee report, or works in a paper folder, even if they only say "next paragraph" or "fix this sentence".
+description: Write, revise or review research-paper text paragraph by paragraph with traceable evidence, correct citations and venue rules (TMLR/arXiv LaTeX by default); check the user's own paper as a referee would (reviewer's-eye pass, mock referee report); draft replies to its reviewers; and guide the user when refereeing someone else's manuscript. Use this skill whenever the user is drafting or editing any part of an academic paper (abstract, introduction, related work, method, results, discussion, limitations, captions, appendix), asks to "go para by para", mentions TMLR, arXiv, OpenReview, natbib, \citet/\citep, a paper's peer review or its reviewers, a rebuttal or response letter, a desk rejection or resubmitting a paper, wants a paper checked as a referee would before submitting, has been invited to review a manuscript or is writing a referee report, or works in a paper folder , even if they only say "next paragraph" or "fix this sentence".
 ---
 
 # Research paper writing, paragraph by paragraph
@@ -32,10 +32,10 @@ Before proposing a research topic, judging a venue, or calling a paper ready, re
 run the desk-reject gate and the topic score, and report bad news first. Never present optimism as assessment; an over-optimistic "ready"
 verdict is a common route to desk rejection. Never recommend submitting
 until the HARD STOP (section 4b of that file) passes in full; its sixth item is the mock referee report described
-below. Venue statistics come from a TMLR review database that
-this text-only edition does not include (the full branch on GitHub has it, with its scripts). Use only the
-figures written in `references/reality-and-topic-selection.md`, say they come from the October 2026 snapshot, and
-never quote venue figures from memory.
+below. Venue statistics come from the paper database (the bundled
+snapshot in assets/); recompute them, never quote them from memory: paper-level figures with
+`scripts/analyze_tmlr_db.py`, review-level shares with `python scripts/sample_reviews.py --shares` (Counting caveat:
+section 3 of `references/reality-and-topic-selection.md`). Read real review excerpts with `scripts/sample_reviews.py`.
 
 ## The paragraph workflow
 
