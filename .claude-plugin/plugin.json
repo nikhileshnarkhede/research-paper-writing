@@ -1,1 +1,6 @@
-{"name": "research-paper-writing", "description": "Write, revise or review research-paper text paragraph by paragraph with traceable evidence, correct citations and venue rules (TMLR/arXiv LaTeX by default); check the user's own paper as a referee would (reviewer's-eye pass, mock referee report); draft replies to its reviewers; and guide the user when refereeing someone else's manuscript. Use this skill whenever the user is drafting or editing any part of an academic paper (abstract, introduction, related work, method, results, discussion, limit"}
+{
+  "name": "research-paper-writing",
+  "version": "1.0.0",
+  "description": "Write, revise and review research papers paragraph by paragraph, with traceable evidence, verified citations and venue rules (TMLR and arXiv LaTeX by default). Also checks your own paper as a referee would, drafts replies to reviewers, and guides you when you referee someone else's manuscript.",
+  "author": { "name": "Nikhilesh Narkhede" }
+}
