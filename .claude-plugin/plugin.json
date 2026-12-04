@@ -2,5 +2,6 @@
   "name": "research-paper-writing",
   "version": "1.0.0",
   "description": "Write, revise and review research papers paragraph by paragraph, with traceable evidence, verified citations and venue rules (TMLR and arXiv LaTeX by default). Also checks your own paper as a referee would, drafts replies to reviewers, and guides you when you referee someone else's manuscript.",
-  "author": { "name": "Nikhilesh Narkhede" }
+  "author": { "name": "Nikhilesh Narkhede" },
+  "license": "MIT"
 }
