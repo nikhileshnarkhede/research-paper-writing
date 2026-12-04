@@ -2,7 +2,7 @@
 
 Built from a database of 1,026 real TMLR papers (619 accepted, 407 rejected, 4,197 reviews, every editor decision; 687 topic-relevant) in
 calibration, uncertainty, selective prediction, conformal prediction, cascades and LLM evaluation, plus TMLR's own
-2026 policies. Database location: D:\ML_AI\LLM\Paper DataBase
+2026 policies. Database: assets/ in this skill
   - tmlr_reviews_full.db (USE THIS): SQLite, 1,026 papers. Tables `papers` (forum, title, outcome, length, decision,
     decision_claims, decision_audience, n_reviews, n_claims_no, n_aud_no, ptype, llm, topic, batch) and `reviews`
     (forum, claims, audience, requested, strengths_weaknesses).
@@ -12,7 +12,7 @@ calibration, uncertainty, selective prediction, conformal prediction, cascades a
 Theme counts are keyword-based and approximate.
 
 ## 1. The lesson that created this file
-The first TrustGate submission (TMLR #12776) was presented to the author as "ready" and TMLR as "close to ideal". It was
+A real submission was presented to its author as "ready" and TMLR as "close to ideal". It was
 desk-rejected within a day. The causes were knowable in advance: product-specific framing, appearance of limited depth,
 "first" novelty phrasing, and a missing mandatory AI-use footnote. Optimism was not checked against base rates.
 
@@ -159,8 +159,8 @@ is only publishable if the result is positive fails this test: say so before wor
   still possible; revealing them closes that route (`references/tmlr.md`, After a rejection).
 
 ## 8b. Which database copy to use (rule)
-- Live copy (may be newer): D:\ML_AI\LLM\Paper DataBase\tmlr_reviews_full.db, reachable only in sessions with the
-  Filesystem connector (Claude Desktop). Copy it into the sandbox, then query.
+- Live copy (may be newer): your own updated copy of tmlr_reviews_full.db, if you keep one. Copy it into the
+  sandbox, then query.
 - Bundled snapshot (always available): assets/tmlr_reviews_full.db inside this skill (1,026 papers, Oct 2026).
 - Use the live copy when accessible; otherwise the snapshot. Always say which copy was used.
 - Recompute numbers with scripts/analyze_tmlr_db.py instead of retyping figures; if the live copy has more papers than
@@ -186,6 +186,6 @@ Extend (worked Oct 2026):
      on 429 wait; on 403 the clearance expired (about every 85-90 requests): re-navigate and wait. Keep progress in
      localStorage and keep each tool call under ~4 minutes (about 80 papers).
   4. Save with browser_evaluate(filename=...): files land in the Claude Desktop app folder
-     (C:\Users\nikhi\AppData\Local\AnthropicClaude\app-<version>\; the version changes on updates; trigger a
-     disallowed-path error to see the current root). The user copies them to D:\ML_AI\LLM\Paper DataBase.
+     (the version changes on updates; trigger a disallowed-path error to see the current root). The user copies
+     them next to the live copy.
   5. Merge into tmlr_reviews_full.db (deduplicate by forum), re-run the analysis, and report any finding that changes.

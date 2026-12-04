@@ -16,4 +16,6 @@ Install the plugin, then work on your paper as usual. The skill starts when you 
 
 ## Setup
 
+This is the full version, on the `full` branch. It includes a TMLR review database (`skills/research-paper-writing/assets/tmlr_reviews_full.db`) and Python scripts that query it. The `main` branch holds the text-only edition listed in the plugin directory.
+
 Writing and review need no setup. Reference notes are in `skills/research-paper-writing/references/`.
