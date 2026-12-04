@@ -1,6 +1,6 @@
 ---
 name: "research-paper-writing"
-description: Write, revise or review research-paper text paragraph by paragraph with traceable evidence, correct citations and venue rules (TMLR/arXiv LaTeX by default); check the user's own paper as a referee would (reviewer's-eye pass, mock referee report); draft replies to its reviewers; and guide the user when refereeing someone else's manuscript. Use this skill whenever the user is drafting or editing any part of an academic paper (abstract, introduction, related work, method, results, discussion, limitations, captions, appendix), asks to "go para by para", mentions TMLR, arXiv, OpenReview, natbib, \citet/\citep, a paper's peer review or its reviewers, a rebuttal or response letter, a desk rejection or resubmitting a paper, wants a paper checked as a referee would before submitting, has been invited to review a manuscript or is writing a referee report, or works in a paper folder (e.g. the TrustGate paper in D:\ML_AI\LLM\TrustGate\Paper), even if they only say "next paragraph" or "fix this sentence".
+description: Write, revise or review research-paper text paragraph by paragraph with traceable evidence, correct citations and venue rules (TMLR/arXiv LaTeX by default); check the user's own paper as a referee would (reviewer's-eye pass, mock referee report); draft replies to its reviewers; and guide the user when refereeing someone else's manuscript. Use this skill whenever the user is drafting or editing any part of an academic paper (abstract, introduction, related work, method, results, discussion, limitations, captions, appendix), asks to "go para by para", mentions TMLR, arXiv, OpenReview, natbib, \citet/\citep, a paper's peer review or its reviewers, a rebuttal or response letter, a desk rejection or resubmitting a paper, wants a paper checked as a referee would before submitting, has been invited to review a manuscript or is writing a referee report, or works in a paper folder, even if they only say "next paragraph" or "fix this sentence".
 ---
 
 # Research paper writing, paragraph by paragraph
@@ -25,19 +25,17 @@ Before writing, read the references that apply:
 - `references/referee-mode.md` when the user has received someone else's manuscript as a reviewer, a reviewer's
   helper or a co-reviewer, or handles one as an editor or area chair. Its confidentiality and AI gate is settled
   before any manuscript content is taken.
-- `references/trustgate-paper.md` when the paper is the TrustGate / Laya calibration audit: story, verified
-  numbers with their source files, figure and table map, terminology, and corrections already made.
 
 ## Reality gate (read first, every time)
 Before proposing a research topic, judging a venue, or calling a paper ready, read
 `references/reality-and-topic-selection.md` and follow its realism protocol: state base rates, list remaining risks,
-run the desk-reject gate and the topic score, and report bad news first. Never present optimism as assessment; the
-first TrustGate submission was desk-rejected after an over-optimistic "ready" verdict. Never recommend submitting
+run the desk-reject gate and the topic score, and report bad news first. Never present optimism as assessment; an over-optimistic "ready"
+verdict is a common route to desk rejection. Never recommend submitting
 until the HARD STOP (section 4b of that file) passes in full; its sixth item is the mock referee report described
-below. Venue statistics come from the paper database (live copy at D:\ML_AI\LLM\Paper DataBase, or the bundled
-snapshot in assets/); recompute them, never quote them from memory: paper-level figures with
-`scripts/analyze_tmlr_db.py`, review-level shares with `python scripts/sample_reviews.py --shares` (Counting caveat:
-section 3 of `references/reality-and-topic-selection.md`). Read real review excerpts with `scripts/sample_reviews.py`.
+below. Venue statistics come from a TMLR review database that
+this text-only edition does not include (the full version on GitHub has it, with its scripts). Use only the
+figures written in `references/reality-and-topic-selection.md`, say they come from the October 2026 snapshot, and
+never quote venue figures from memory.
 
 ## The paragraph workflow
 
@@ -91,7 +89,7 @@ may be informal; the draft stays formal.
 ## Honesty in explanations
 
 The plain-language explanation, the interview answer and the reviewer answers follow the same claim discipline as
-the paper. Simplifying must not upgrade a result: "Laya is wrong in different directions" is fine; "Laya is
+the paper. Simplifying must not upgrade a result: "the model is wrong in different directions" is fine; "the model is
 broken" is not. Every simple claim must be one the author could defend with the numbers.
 
 ## Citations
