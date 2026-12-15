@@ -1,9 +1,9 @@
 # Peer review: how it runs, how reviewers read, and how to write for it
 
 Sources: the author's private notes on the Nature Masterclasses course "Focus on Peer Review" (four modules, completed
-17 Nov 2026; files Moduel 01.txt to Moduel 04.txt, not bundled) and the Nature process infographic (2017). Not sources:
-the handbook derived from those notes (Peer-Review-Guide.html), and the four answer paragraphs of the unheaded quiz
-after Lesson 7 in Moduel 03.txt, which are not course text and must not be cited as the course's view. Venue and
+17 Nov 2026; one notes file per module, not bundled) and the Nature process infographic (2017). Not sources:
+the handbook derived from those notes (an HTML peer-review guide), and the four answer paragraphs of the unheaded quiz
+after Lesson 7 in the module 3 notes, which are not course text and must not be cited as the course's view. Venue and
 publisher rules were read on the live pages on 2 Dec 2026, unless another date is given.
 Conventions: a tag such as (M2.4) means module 2, lesson 4 of those notes, and marks what the course says about
 reviewers and editors. A sentence starting "So:" is this skill's author-side reading of it, not a course statement.
@@ -147,8 +147,8 @@ Mock referee report, step by step:
 
 1. Read as a reviewer has to: the paper and its supplement only, as the compiled PDF shows them (a referee sees no
    source comments and, at a double-blind venue, no author block; put source-only observations in a separate note).
-   No chat history, no author explanations, no result files. When a subagent is available, give a fresh one only the
-   PDF or the .tex and the venue's criteria. If none is available and this conversation helped write the paper, this
+   No chat history, no author explanations, no result files. Best is a fresh conversation that sees only the
+   PDF or the .tex and the venue's criteria. If that is not possible and this conversation helped write the paper, this
    condition cannot be met: say at the top of the report that the reader was not fresh, cite only what is on the page,
    and recommend repeating the report in a fresh conversation that receives only the PDF.
 2. Do the first-impression pass first (`references/checklists.md`) and write the impression down before reading on.
@@ -259,7 +259,7 @@ The TMLR-specific playbook is section 8 of
   quality, and an unknown name may be assumed weaker (M3.5, M4.1).
   So: for a little-known author, intact anonymity is protection. Follow the Anonymity section of SKILL.md exactly, and
   take double-blind review where a journal offers it as an option ([Nature] the course says Nature journals do, M3.5;
-  the policy page now says some do: nature.com/nature-portfolio/editorial-policies/peer-review, read 3 Dec 2026).
+  the Nature Portfolio peer-review policy page now says some do, read 3 Dec 2026).
   A named preprint has two sides: it makes the author findable, but it dates the work, and a slow round can let others
   publish first (M1.5). State both to the author and let them choose.
 - Reuse of text and figures. Copying published text or figures without proper credit is plagiarism even when the earlier
@@ -292,9 +292,9 @@ The TMLR-specific playbook is section 8 of
 - AI use is governed by the venue. TMLR requires a first-page footnote (`references/tmlr.md`). Springer Nature journals
   do not accept an AI tool as an author and require generative-AI use to be declared in the manuscript: in the Methods
   when it was part of the research, plus an AI Use Declaration (read 2 Dec 2026:
-  group.springernature.com/gp/group/ai/ai-guidance-for-researchers-editors-reviewers and
-  nature.com/nature-portfolio/editorial-policies/ai). Check the target journal's own page before submitting; these
-  policies changed more than once in 2026 (archived copies of the nature.com page, read 3 Dec 2026).
+  Springer Nature's AI guidance for researchers, editors and reviewers, and
+  the Nature Portfolio editorial policy page on AI). Check the target journal's own page before submitting; these
+  policies changed more than once in 2026 (archived copies of the Nature Portfolio page, read 3 Dec 2026).
 
 ## 8. Review models and special cases
 - Review models (M4.1): single-blind, double-blind, open, transparent and post-publication. What open and transparent

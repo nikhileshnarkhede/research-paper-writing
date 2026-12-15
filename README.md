@@ -12,8 +12,8 @@ A Claude skill for writing research papers one paragraph at a time. For each par
 
 ## How to use it
 
-Install the plugin, then work on your paper as usual. The skill starts when you draft or edit paper text, mention TMLR, arXiv or OpenReview, or ask to "go para by para".
+Work on your paper as usual. The skill starts when you draft or edit paper text, mention TMLR, arXiv or OpenReview, or ask to "go para by para".
 
-## Setup
+## Text-only edition
 
-No setup is needed. This edition has no scripts and no database, so the TMLR venue statistics and review sampling are not included. The full version, with the database and scripts, is on the `full` branch of https://github.com/nikhileshnarkhede/research-paper-writing.
+This edition is text only. It has no database, so live TMLR venue statistics and review sampling are not included; the skill uses fixed figures from an October 2026 snapshot instead. A full edition with the TMLR review database is kept separately by the author.

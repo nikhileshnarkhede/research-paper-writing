@@ -18,9 +18,9 @@ Sources and conventions: the author's notes on the Nature Masterclasses course "
 practice at Nature journals, never a rule for another venue. In replies say "the peer-review course", and leave out the
 tags and the rule numbers of section 1. Publisher, COPE and TMLR rules were read on the live pages on 2 Dec 2026, and
 they change (Springer Nature changed its AI policy pages more than once in 2026).
-Before quoting a policy to a user with a real assignment: with a web tool, re-open the page named in the bullet (send
-the address only, nothing about the user or the manuscript) and say where it differs from this summary; nature.com,
-link.springer.com and publicationethics.org refuse a plain fetch and need a browser tool. Without a web tool, quote the
+Before quoting a policy to a user with a real assignment: if Claude can open web pages, re-open the page named in the bullet (send
+the address only, nothing about the user or the manuscript) and say where it differs from this summary; the Nature,
+Springer and COPE sites may only open in a full browser. Without web access, quote the
 summary with its read date and ask the user to confirm it on the live page or in the invitation letter. A policy that
 can be neither re-read nor confirmed counts as unknown (rule 2).
 
@@ -35,28 +35,28 @@ What the policies say (read 2 Dec 2026):
 - Springer Nature journals (Nature Portfolio, Springer, BMC). The current framework: manuscript content, review
   reports and other confidential information must not go into unsecured or public AI systems; limited use of
   manuscript content may be acceptable in a secure or institutionally approved tool, depending on its data and privacy
-  settings; with a public tool a reviewer may still work from their own notes and generalised descriptions (no
+  controls; with a public tool a reviewer may still work from their own notes and generalised descriptions (no
   manuscript text, figures, identifiable content or novel results, conclusions or methods) and ask what to look for,
   not what to conclude; AI must not generate or replace the evaluation, the report or the recommendation; improving
   the clarity, tone and structure of the reviewer's own comments is allowed; any AI use is disclosed in the report,
-  and disclosing does not count against the reviewer (nature.com/nature-portfolio/editorial-policies/ai;
-  springernature.com/gp/policies/editorial-policies/using-ai-in-peer-review). An older and stricter paragraph is still
+  and disclosing does not count against the reviewer (Nature Portfolio editorial policy page on AI;
+  Springer Nature policy page on using AI in peer review). An older and stricter paragraph is still
   live in the peer-review policy sections of all three imprints, in the Nature Portfolio guide for the Communications
-  journals and on Nature's pages for referees: do not upload manuscripts into generative AI tools, and declare any AI
-  support in the report (imprint pages: nature.com/nature-portfolio/editorial-policies/peer-review;
-  link.springer.com/brands/springer/journal-policies; link.springer.com/brands/bmc/editorial-policies). This skill's
+  journals and on Nature's pages for referees: do not put manuscripts into generative AI tools, and declare any AI
+  support in the report (imprint pages: the Nature Portfolio peer-review policy;
+  the Springer journal policies; the BMC editorial policies). This skill's
   reading while both texts are live: nothing from the manuscript and no draft of the report goes into an AI tool that
   the editor has not confirmed (the user's own generalised notes: only as rule 2 allows), and any AI help is declared.
 - COPE, Ethical guidelines for peer reviewers (version 2, Sept 2017, doi 10.24318/cope.2019.1.9): keep the review
   confidential, use nothing from it for anyone's advantage, involve nobody else without the journal's permission, name
-  anyone who helped. It says nothing about AI. A 2026 COPE Forum case (26-02) advises against reviewers uploading
-  manuscripts to AI tools, and is explicitly not formal COPE guidance.
+  anyone who helped. It says nothing about AI. A 2026 COPE Forum case (26-02) advises against reviewers putting
+  manuscripts into AI tools, and is explicitly not formal COPE guidance.
 - TMLR: a submission that reaches reviewers is already public on OpenReview. Reviewers may use LLMs as aids (the guide's
   examples: finding where a notation is defined, grammar and wording, checking the review against TMLR's criteria), but
   are expected to read the paper, form their own view of it and answer for what their review says
-  (jmlr.org/tmlr/reviewer-guide.html, LLM use). Low-quality contributions that look largely LLM-generated, reviews
-  included, are examined closely (jmlr.org/tmlr/editorial-policies.html). No TMLR page read on 2 Dec 2026 rules on
-  uploading a submission or asks reviewers to declare LLM use. The rest of what a TMLR reviewer needs is in
+  (TMLR reviewer guide, LLM use). Low-quality contributions that look largely LLM-generated, reviews
+  included, are examined closely (TMLR editorial policies). No TMLR page read on 2 Dec 2026 rules on
+  putting a submission into an AI tool or asks reviewers to declare LLM use. The rest of what a TMLR reviewer needs is in
   `references/tmlr.md`, "For reviewers".
 - Any other journal or conference: its own policy decides. Do not assume that an allowance above applies there.
   Guidelines that say nothing about AI count as unknown: look at the invitation letter and the publisher's policy,
@@ -95,13 +95,13 @@ Rules for Claude:
    reference to what it says, its topic included); do not guess at consequences. Once the answers to rule 1 exclude
    rules 3 and 4, advise telling the editor (for an editor or area chair: whoever the venue names), who decides what
    follows, and offer to draft that short note; suggest deleting the conversation where the product allows (depending
-   on the product and its settings, this may shorten how long the text is kept; it never undoes the upload).
+   on the product and its options, this may shorten how long the text is kept; it never undoes the sharing).
 3. Policy permits limited use in a secure or approved tool. A personal account is not such a tool by default, and Claude
    cannot judge whether this session qualifies. Tell the user what the venue asks of such a tool; Springer Nature asks
    four questions, which grade the risk and set no pass mark: is it a public tool that may store or reuse inputs (if so,
    no manuscript content); does their institution provide it; can retention be switched off; is it an enterprise or
    local tool. Proceed only when the user states that the venue or their institution has approved this tool for
-   confidential manuscripts and, for a Springer Nature journal, that the editor has confirmed it (the older no-upload
+   confidential manuscripts and, for a Springer Nature journal, that the editor has confirmed it (the older no-AI-tool
    paragraph is still live). Then use the least content the task needs, send none of it to a web search or any other
    outside service, and record in the reply that this rests on the user's statement. In every other case rule 2 applies.
 4. Public submission with LLM aids allowed (TMLR; at another venue, only the uses its own policy names): Claude may help
@@ -231,10 +231,10 @@ Recommendations: give one only where the venue asks. [Nature] The course's Natur
 whether the paper should appear in the journal: they want to know what is interesting and how sound it is, and decide
 themselves (M1.8, M4.3). Nature's page for referees says a recommended course of action is welcome but optional, and
 that laying out the case for and against publishing often helps the editors as much as a recommendation does
-(nature.com/nature/for-referees/policies-and-processes). Not every Nature Portfolio title works this way: the guide
+(Nature for-referees page, policies and processes). Not every Nature Portfolio title works this way: the guide
 for the Communications journals does ask whether the paper merits publication there, so check the form of the journal
 in hand. COPE: any recommendation should be consistent with the comments.
-[Nature] Nature's "How to Write a Report" page (nature.com/nature/for-referees/how-to-write-a-report) asks for: key
+[Nature] Nature's "How to Write a Report" page for referees asks for: key
 results; validity; originality and significance; data and methodology; statistics and uncertainties; conclusions;
 suggested improvements; references; clarity and context; and a note of anything outside the reviewer's expertise. The
 Nature Portfolio peer-review policy page carries the same nine headings plus a tenth, on inflammatory material.
@@ -306,7 +306,7 @@ name and affiliation, but a manuscript can reveal its authors, and conflicts fro
   and the co-reviewer is named. Introduce yourself to editors; join a society in the field.
 - Web of Science Researcher Profile records reviews (M1.9); it replaced Publons in Aug 2022 (Clarivate help centre,
   read 2 Dec 2026). [Nature] Nature journals do not pass reports to such sites automatically and ask reviewers to
-  check with the editor before posting (nature.com/nature/for-referees/reviewer-recognition).
+  check with the editor before posting (Nature for-referees page on reviewer recognition).
 - TMLR: how reviewers join, and the yearly review load, are in `references/tmlr.md`, "For reviewers".
 
 ## 10. Report skeleton (when the venue gives no form)

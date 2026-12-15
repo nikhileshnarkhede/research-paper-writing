@@ -33,7 +33,7 @@ run the desk-reject gate and the topic score, and report bad news first. Never p
 verdict is a common route to desk rejection. Never recommend submitting
 until the HARD STOP (section 4b of that file) passes in full; its sixth item is the mock referee report described
 below. Venue statistics come from a TMLR review database that
-this text-only edition does not include (the full branch on GitHub has it, with its scripts). Use only the
+this text-only edition does not include (the full edition of this skill has it, with the tools that query it). Use only the
 figures written in `references/reality-and-topic-selection.md`, say they come from the October 2026 snapshot, and
 never quote venue figures from memory.
 
@@ -202,7 +202,7 @@ policy for their role. `references/referee-mode.md` says how the others are hand
   `Section~\ref{...}`, `Figure~\ref{...}`, `Table~\ref{...}`.
 - Place figures with `[t]` right after the paragraph that first references them.
 - Use the venue's `math_commands.tex` notation for vectors, matrices and expectations.
-- Escape `_ % & # $` in running text (underscores in visible text break the build); code names in `\texttt{}`.
+- Escape underscores, percent, ampersand, hash and dollar signs in running text (underscores in visible text break the build); code names in `\texttt{}`.
 - Unfinished text uses a visible `\todo{...}` macro, never silent placeholders.
 - Give reviewers addresses to cite: numbered sections, figures and tables, and a number on every equation that
   carries a claim. Number the lines where the venue allows it; never at TMLR (`references/tmlr.md`, Line numbers).

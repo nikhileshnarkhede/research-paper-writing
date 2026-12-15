@@ -85,7 +85,7 @@ Reviewer checks (M2.2, M2.13, M4.5): can the reviewer open the data and code; is
 claims (raw data, how uncertainties were calculated); are the files organised and described; is the description
 sufficient for others to verify or extend the work ([Nature], M4.4); is the format standard and reusable?
 So: on the day of submission, test the anonymised link from a clean browser; add a README that maps each table and
-figure to the script and the result file behind it.
+figure to the code and the result file behind it.
 
 ## First-impression pass (on the finished draft, and again before submission)
 Read only what a reviewer looks at first (M2.4): title, abstract, introduction, figures, perhaps the conclusion and the

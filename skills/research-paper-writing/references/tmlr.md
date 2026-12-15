@@ -1,13 +1,13 @@
 # TMLR and arXiv: venue rules
 
 ## Template and build
-- Official style files: https://github.com/JmlrOrg/tmlr-style-file (`tmlr.sty`, `tmlr.bst`, `fancyhdr.sty`,
+- Official style files: the JmlrOrg tmlr-style-file repository on GitHub (`tmlr.sty`, `tmlr.bst`, `fancyhdr.sty`,
   `math_commands.tex`). Bibliography via natbib with `\bibliographystyle{tmlr}` (author-year).
 - Three modes from one source, switched on the `\usepackage{tmlr}` line:
   - `\usepackage{tmlr}`: submission, authors hidden automatically, header "Under review as submission to TMLR".
   - `\usepackage[preprint]{tmlr}`: arXiv version, authors shown, no mention of TMLR.
   - `\usepackage[accepted]{tmlr}`: camera-ready (fill `\month`, `\year`, `\openreview`).
-- Without Perl, build with `pdflatex -> bibtex -> pdflatex -> pdflatex` (latexmk needs Perl on Windows/MiKTeX).
+- Compile in the usual order: LaTeX, then BibTeX, then LaTeX twice (the automatic build helper needs Perl on Windows/MiKTeX).
 
 ## Review model
 - Double-blind, rolling submissions on OpenReview. Reviews weigh technical correctness and whether claims are
@@ -19,7 +19,7 @@
 ## Preprints and anonymity
 - Authors may post to arXiv at any time, anonymously or with names. The TMLR submission must not link to the
   named version, and the paper must not cite its own arXiv version as the authors' work.
-- The submitted code link must be anonymized (for example an anonymous.4open.science mirror); the real repository
+- The submitted code link must be anonymized (for example an Anonymous GitHub mirror); the real repository
   and DOI go into the camera-ready version.
 - Every author needs a complete OpenReview profile (affiliations, conflicts, publication history). Profiles without
   an institutional email can take a while to be approved: create them early.
@@ -34,7 +34,7 @@
   ("AI use by authors"); every author's remaining quota ("Quota details"). And that no pause is on ("Submission pause").
 
 ## arXiv packaging (verified against arXiv help pages and blog, Sept 2026)
-- Submit LaTeX source, not a PDF made from LaTeX. pdflatex figures must be PDF, PNG or JPG.
+- Submit LaTeX source, not a PDF made from LaTeX. With the PDF LaTeX engine, figures must be PDF, PNG or JPG.
 - File names: only a-z A-Z 0-9 _ + - . , = ; arXiv's file system is case-sensitive.
 - Ship custom style files (tmlr.sty, tmlr.bst, fancyhdr.sty) and math_commands.tex.
 - Include the compiled .bbl (arXiv now also processes .bib since Nov 2025, but the .bbl is safest). \pdfoutput=1 in the
@@ -43,7 +43,7 @@
 - Abstract field: plain text, at most 1,920 characters; comments field: pages, figures, tables, code link.
 - TMLR requires author-year citations; numbered [1] citations are for the arXiv build only (switch \numberedcitestrue).
 
-## Full TMLR guideline digest (read Oct 2026 from jmlr.org/tmlr: acceptance criteria, editorial policies, author,
+## Full TMLR guideline digest (read Oct 2026 from the TMLR website: acceptance criteria, editorial policies, author,
 ## reviewer and AE guides, FAQ, ethics). Apply to every TMLR paper.
 - [Dec 2026 corrections: most desk rejections now come from the Editors-in-Chief; a paper can proceed with two reviews;
   the step-by-step section below is more exact on the review form and the AI-use rules and wins where the two differ.]
@@ -73,9 +73,9 @@
 - Broader Impact Statement required if significant risk of harm; ethics expects discussion of harms and mitigations.
 - Copyright: CC BY 4.0, authors keep copyright; arXiv allowed anytime if the submission does not link to it.
 
-## How TMLR review runs, step by step (read 2 Dec 2026 from the jmlr.org/tmlr pages, blog.tmlr.org and the
+## How TMLR review runs, step by step (read 2 Dec 2026 from the TMLR website pages, the TMLR blog and the
 ## tmlr-style-file repository; the rules changed several times in 2026, so re-read the live pages before submitting)
-Who re-reads: Claude, with a web tool, before a readiness verdict that would otherwise be yes; without one, it tells the
+Who re-reads: Claude, when it can open web pages, before a readiness verdict that would otherwise be yes; without one, it tells the
 author to re-read before submitting. The review form has no "comments to the editor" box (reviewer guide).
 
 - Who sees what, when: the paper becomes public once the Action Editor (AE) sends it to reviewers. Each review is shown
@@ -91,7 +91,7 @@ author to re-read before submitting. The review form has no "comments to the edi
   2026 every submission also gets one AI-generated review (by CSPaper) on claims versus evidence only: marked as such,
   advisory, authors may reply, it does not reply back. The AE can use it in the decision, with the human reviews and the
   authors' reply, and at the desk stage (blog, 4 Jul and 15 Oct 2026). Experimental, with a voluntary author survey
-  (marking and survey: jmlr.org/tmlr/ai-review-authors.html, read 3 Dec 2026).
+  (marking and survey: the TMLR page on AI review for authors, read 3 Dec 2026).
 - Review form: five items in the reviewer guide, with no score and no recommendation in the first review. Summary of
   contributions, in the reviewer's own words, with key strengths and weaknesses; criterion 1 ("claims and evidence") and
   criterion 2 ("audience"), each yes or no with an explanation; requested changes, each marked as critical for the
@@ -104,7 +104,7 @@ author to re-read before submitting. The review form has no "comments to the edi
   authors are strongly advised to respond and revise within 2 weeks of the third review, and should generally not expect
   an extension (FAQ). Reviewers can file recommendations 2 to 4 weeks after the third review (AE guide; reviewer guide:
   up to 1 month); AE decision within 1 week of the recommendations; target about 9 weeks from submission, with no
-  guarantee. TMLR recommends waiting for all three reviews before uploading a revised PDF, and a comment to announce
+  guarantee. TMLR recommends waiting for all three reviews before posting a revised PDF, and a comment to announce
   each revision. Reviewers are told to acknowledge changes and to signal when they would recommend acceptance.
 - Decisions: three outcomes only. Accept as is. Accept with minor revision: the changes go into the camera-ready
   version, which the AE checks. Reject: the AE says whether a significantly revised version would be considered. There
@@ -148,10 +148,10 @@ author to re-read before submitting. The review form has no "comments to the edi
   are posted (FAQ). Reviewers join by volunteering or nomination; default load at most 6 reviews a year. Cite sections,
   equations, figures and tables (no line numbers). How Claude handles a review is in `references/referee-mode.md`.
 
-### Announced for January 2027 (TMLR blog, 1 Dec 2026; some details were still to come, so re-read blog.tmlr.org first)
+### Announced for January 2027 (TMLR blog, 1 Dec 2026; some details were still to come, so re-read the TMLR blog first)
 - A new submission-form field: one text box, a line per author (name, then 1 to 2 sentences on how the paper fits their
   broader research agenda), public once the paper is de-anonymised. Fit is judged loosely; one may say it does not fit.
-- A much higher bar for ambition: what a few generic prompts to an agentic system can produce counts as a class project.
+- A much higher bar for ambition: what a few generic prompts to an AI system can produce counts as a class project.
   More ambitious, per the post: preregistered LLM-as-judge studies, human studies for benchmarks, user-facing tools.
 - Relaxed author-anonymity requirements, so that authors can release larger public artifacts (details in a later post).
 - A desk triage with three routes: straight to full review, desk rejection, or, as a pilot, an automated, video-recorded

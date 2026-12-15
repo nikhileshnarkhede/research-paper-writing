@@ -3,7 +3,7 @@
 Built from a database of 1,026 real TMLR papers (619 accepted, 407 rejected, 4,197 reviews, every editor decision; 687 topic-relevant) in
 calibration, uncertainty, selective prediction, conformal prediction, cascades and LLM evaluation, plus TMLR's own
 2026 policies. The database itself is only in
-the full branch of this skill on GitHub; this text-only edition keeps the findings.
+the full edition of this skill; this text-only edition keeps the findings.
 Theme counts are keyword-based and approximate.
 
 ## 1. The lesson that created this file
@@ -31,7 +31,7 @@ desk-rejected within a day. The causes were knowable in advance: product-specifi
 - Combined estimate for an empirical paper: P(accept) about 0.47 x 0.72 = roughly 30-35% at best, and LOWER for a
   solo, first-time TMLR author with a prior desk rejection. Plan for rejection; treat acceptance as the upside.
 - Quota: a solo author has about 2 TMLR submissions per year; desk rejections count.
-- Sampling caveat: all rejected papers found were downloaded, but accepted papers were partly selected by topic
+- Sampling caveat: all rejected papers found were collected, but accepted papers were partly selected by topic
   keywords, so rejection rates by subgroup are approximate. Within-group statistics (verdict rates) are robust.
 - Counting caveat (2 Dec 2026; the older figures here and in tmlr.md were NOT changed): the "4,197 reviews" of the
   header and of this section's heading are rows; 3,171 carry text and 3,032 carry yes/no answers. Review-level shares below use the answered basis, with per-row
@@ -152,5 +152,5 @@ is only publishable if the result is positive fails this test: say so before wor
   still possible; revealing them closes that route (`references/tmlr.md`, After a rejection).
 
 ## 8b. The database
-The review database and the scripts that query it are only in the full branch of this skill on GitHub. In this
+The review database and the tools that query it are only in the full edition of this skill. In this
 edition, use the figures written above and say they come from the October 2026 snapshot.
