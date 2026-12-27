@@ -93,7 +93,7 @@ with the method step and its section number; arrows drawn between nodes, with a 
 carries something specific (for example scores). A `% Source:` comment names the method section and the date the
 spec was approved.
 
-Needs `\usepackage{tikz}` and `\usetikzlibrary{positioning, arrows.meta}` in the preamble.
+Needs the `tikz` package with its positioning and arrow-tip (arrows, meta) libraries loaded in the preamble.
 
 ## 5. Check pass (after every render; at most three rounds)
 
