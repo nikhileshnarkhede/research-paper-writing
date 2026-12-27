@@ -1,6 +1,6 @@
 ---
 name: "research-paper-writing"
-description: Write, revise or review research-paper text paragraph by paragraph with traceable evidence, correct citations and venue rules (TMLR/arXiv LaTeX by default); check the user's own paper as a referee would (reviewer's-eye pass, mock referee report); draft replies to its reviewers; and guide the user when refereeing someone else's manuscript. Use this skill whenever the user is drafting or editing any part of an academic paper (abstract, introduction, related work, method, results, discussion, limitations, captions, appendix), asks to "go para by para", mentions TMLR, arXiv, OpenReview, natbib, \citet/\citep, a paper's peer review or its reviewers, a rebuttal or response letter, a desk rejection or resubmitting a paper, wants a paper checked as a referee would before submitting, has been invited to review a manuscript or is writing a referee report, or works in a paper folder, even if they only say "next paragraph" or "fix this sentence".
+description: Write, revise or review research-paper text paragraph by paragraph with traceable evidence, correct citations and venue rules (TMLR by default, or any venue's template); make and check its figures and diagrams; check the user's own paper as a referee would; draft replies to its reviewers; and guide the user when refereeing someone else's manuscript. Use this skill whenever the user is drafting or editing any part of an academic paper (abstract, introduction, related work, method, results, discussion, limitations, captions, appendix), asks to "go para by para", asks for a figure or diagram, mentions TMLR, arXiv, OpenReview, another venue or its template, natbib, \citet/\citep, a paper's peer review or its reviewers, a rebuttal or response letter, a desk rejection or resubmitting a paper, wants a paper checked as a referee would before submitting, has been invited to review a manuscript or is writing a referee report, or works in a paper folder, even if they only say "next paragraph" or "fix this sentence".
 ---
 
 # Research paper writing, paragraph by paragraph
@@ -17,9 +17,13 @@ Work drop by drop: one paragraph at a time, understood before the next begins. T
 paragraphs the author owns, not from a draft they skimmed.
 
 Before writing, read the references that apply:
+- `references/venues.md` first, once per paper: settle the venue (TMLR by default, a venue profile, or the user's
+  own template) and the venue profile that the rest of this skill applies.
 - `references/tmlr.md` for TMLR/arXiv LaTeX, anonymity and submission rules (default venue).
 - `references/checklists.md` for section-level checklists, the "Reviewer checks" for each section, the
   first-impression pass, the whole-paper check and reviewer-question prep.
+- `references/figures.md` before making or changing any figure: the figure plan, plots read straight from result
+  files, diagrams as TikZ from an approved spec, the check pass and the delivery format for a figure.
 - `references/peer-review.md` for how editors and reviewers read and judge a paper, the reviewer's-eye pass, the
   mock referee report, and answering reviewers. Read it before a self-review, a rebuttal or a resubmission.
 - `references/referee-mode.md` when the user has received someone else's manuscript as a reviewer, a reviewer's
@@ -32,7 +36,8 @@ Before proposing a research topic, judging a venue, or calling a paper ready, re
 run the desk-reject gate and the topic score, and report bad news first. Never present optimism as assessment; an over-optimistic "ready"
 verdict is a common route to desk rejection. Never recommend submitting
 until the HARD STOP (section 4b of that file) passes in full; its sixth item is the mock referee report described
-below. Venue statistics come from a TMLR review database that
+below. For a venue other than TMLR, apply its venue profile in place of the TMLR items (`references/venues.md`,
+section 3). Venue statistics come from a TMLR review database that
 this text-only edition does not include (the full edition of this skill has it, with the tools that query it). Use only the
 figures written in `references/reality-and-topic-selection.md`, say they come from the October 2026 snapshot, and
 never quote venue figures from memory.
@@ -60,6 +65,19 @@ Work on one paragraph at a time. For each one:
    the intuition behind the research choice and the honest interview answer (delivery format below).
 6. **Present, then apply.** Show the user everything in the delivery format. Write it into the `.tex` file only
    after the user approves or asks for it.
+
+## Figures and diagrams
+
+A figure is evidence and follows the paragraph rules. Follow `references/figures.md`; in short:
+
+- Make a figure plan first (one row per figure: the claim it supports, plot or diagram, source, where it is first
+  cited) and get the author's approval.
+- Plots: code reads the values straight from the result file; never retype numbers or list them in a description
+  first. Vector PDF, embedded fonts, error bars from the file, a `% Source:` line naming the file and the code.
+- Diagrams: write a spec in words (every box and arrow with its source in the method text), get it approved, then draw
+  it in TikZ. Never use an image-generation model for a diagram or a plot.
+- Render, look at the image, run the check pass (fidelity, legibility, stand-alone, honesty, consistency), at most
+  three rounds. Present the figure in the delivery format for a figure; it goes into the `.tex` only after approval.
 
 ## Delivery format for each paragraph
 
@@ -93,6 +111,9 @@ the paper. Simplifying must not upgrade a result: "the model is wrong in differe
 broken" is not. Every simple claim must be one the author could defend with the numbers.
 
 ## Citations
+
+The commands below are for natbib author-year styles (TMLR and many ML venues). With a numeric style that
+does not load natbib, write "Smith et al.~\cite{key} show" instead (`references/venues.md`, section 3).
 
 - `\citet{key}` when the authors are part of the sentence: "\citet{guo2017calibration} showed that ...".
 - `\citep{key}` when the citation backs a statement: "... is the standard fix \citep{guo2017calibration}."
@@ -233,6 +254,7 @@ policy for their role. `references/referee-mode.md` says how the others are hand
 - [ ] Reviewer answers are honest, including "not tested" where that is the truth.
 - [ ] The "Reviewer checks" that bear on this paragraph are answered, or listed as open and marked major or minor.
 - [ ] Each figure or table the paragraph cites shows exactly what the sentence says, and reads on its own.
+- [ ] A figure made or changed for this paragraph passed the check pass in `references/figures.md`.
 - [ ] Whatever a reviewer needs in order to believe the claim is in the main text, or the main text states it and
       points to the exact appendix item; if not, the claim is narrowed.
 - [ ] One understanding-check question included.
