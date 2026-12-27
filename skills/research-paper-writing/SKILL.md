@@ -17,12 +17,12 @@ Work drop by drop: one paragraph at a time, understood before the next begins. T
 paragraphs the author owns, not from a draft they skimmed.
 
 Before writing, read the references that apply:
-- `references/venues.md` first, once per paper: settle the venue (TMLR by default, a venue profile, or the user's
+- `references/venues.txt` first, once per paper: settle the venue (TMLR by default, a venue profile, or the user's
   own template) and the venue profile that the rest of this skill applies.
 - `references/tmlr.md` for TMLR/arXiv LaTeX, anonymity and submission rules (default venue).
 - `references/checklists.md` for section-level checklists, the "Reviewer checks" for each section, the
   first-impression pass, the whole-paper check and reviewer-question prep.
-- `references/figures.md` before making or changing any figure: the figure plan, plots read straight from result
+- `references/figures.txt` before making or changing any figure: the figure plan, plots read straight from result
   files, diagrams as TikZ from an approved spec, the check pass and the delivery format for a figure.
 - `references/peer-review.md` for how editors and reviewers read and judge a paper, the reviewer's-eye pass, the
   mock referee report, and answering reviewers. Read it before a self-review, a rebuttal or a resubmission.
@@ -36,7 +36,7 @@ Before proposing a research topic, judging a venue, or calling a paper ready, re
 run the desk-reject gate and the topic score, and report bad news first. Never present optimism as assessment; an over-optimistic "ready"
 verdict is a common route to desk rejection. Never recommend submitting
 until the HARD STOP (section 4b of that file) passes in full; its sixth item is the mock referee report described
-below. For a venue other than TMLR, apply its venue profile in place of the TMLR items (`references/venues.md`,
+below. For a venue other than TMLR, apply its venue profile in place of the TMLR items (`references/venues.txt`,
 section 3). Venue statistics come from a TMLR review database that
 this text-only edition does not include (the full edition of this skill has it, with the tools that query it). Use only the
 figures written in `references/reality-and-topic-selection.md`, say they come from the October 2026 snapshot, and
@@ -68,7 +68,7 @@ Work on one paragraph at a time. For each one:
 
 ## Figures and diagrams
 
-A figure is evidence and follows the paragraph rules. Follow `references/figures.md`; in short:
+A figure is evidence and follows the paragraph rules. Follow `references/figures.txt`; in short:
 
 - Make a figure plan first (one row per figure: the claim it supports, plot or diagram, source, where it is first
   cited) and get the author's approval.
@@ -113,7 +113,7 @@ broken" is not. Every simple claim must be one the author could defend with the 
 ## Citations
 
 The commands below are for natbib author-year styles (TMLR and many ML venues). With a numeric style that
-does not load natbib, write "Smith et al.~\cite{key} show" instead (`references/venues.md`, section 3).
+does not load natbib, write "Smith et al.~\cite{key} show" instead (`references/venues.txt`, section 3).
 
 - `\citet{key}` when the authors are part of the sentence: "\citet{guo2017calibration} showed that ...".
 - `\citep{key}` when the citation backs a statement: "... is the standard fix \citep{guo2017calibration}."
@@ -254,7 +254,7 @@ policy for their role. `references/referee-mode.md` says how the others are hand
 - [ ] Reviewer answers are honest, including "not tested" where that is the truth.
 - [ ] The "Reviewer checks" that bear on this paragraph are answered, or listed as open and marked major or minor.
 - [ ] Each figure or table the paragraph cites shows exactly what the sentence says, and reads on its own.
-- [ ] A figure made or changed for this paragraph passed the check pass in `references/figures.md`.
+- [ ] A figure made or changed for this paragraph passed the check pass in `references/figures.txt`.
 - [ ] Whatever a reviewer needs in order to believe the claim is in the main text, or the main text states it and
       points to the exact appendix item; if not, the claim is narrowed.
 - [ ] One understanding-check question included.

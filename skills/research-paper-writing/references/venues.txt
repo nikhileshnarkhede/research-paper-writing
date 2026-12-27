@@ -50,7 +50,7 @@ Compile the template unchanged once, before any writing, and keep that clean bui
 - **Length.** Check the page limit on the compiled PDF in submission mode, counting only what the venue counts.
 - **Required sections and statements.** Add each one the profile lists, with the venue's exact heading and position
   (for example a "Limitations" section before the references, an AI or LLM usage statement, a paper checklist).
-- **Figures.** Size for the venue's column width (`references/figures.md`, Plots).
+- **Figures.** Size for the venue's column width (`references/figures.txt`, Plots).
 - **Line numbers.** Use them only where the venue's style provides them.
 - **Base rates and real reviews.** Each venue has its own database or none; never transfer one venue's numbers to
   another.
