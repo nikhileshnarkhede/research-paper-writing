@@ -40,12 +40,12 @@ Compile the template unchanged once, before any writing, and keep that clean bui
 ## 3. What the profile changes in this skill
 
 - **Citations.** Check whether the style loads natbib (search the style or class file for `natbib`):
-  - natbib, author-year: use `\citet` and `\citep` as in `SKILL.md`.
+  - natbib, author-year: use `\citet` and `\citep` as in the skill's Citations section.
   - natbib in numeric mode (for example the CVPR 2025 style, `numbers` option): `\citet{key}` still works and prints
     "Guo and Pleiss [1]"; use `\cite{key}` for a plain bracketed number.
   - no natbib (for example plain numeric BibTeX styles): `\citet` is an undefined command and breaks the build; write
     "Smith et al.~\cite{key} show" and "... \cite{key}." Never add natbib to a style that forbids package changes.
-- **Anonymity.** Apply `SKILL.md`, Anonymity, only for double-blind venues; follow the venue's preprint rule for how
+- **Anonymity.** Apply the skill's Anonymity section only for double-blind venues; follow the venue's preprint rule for how
   to refer to an arXiv version.
 - **Length.** Check the page limit on the compiled PDF in submission mode, counting only what the venue counts.
 - **Required sections and statements.** Add each one the profile lists, with the venue's exact heading and position

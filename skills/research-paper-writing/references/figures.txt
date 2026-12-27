@@ -58,7 +58,7 @@ Make a short table with one row per figure and get the author's approval:
 - Start a bar axis at zero; if a line axis does not start at zero, make that visible.
 - Same method names, colours and order in every figure of the paper.
 - Clear the PDF's creator and producer fields so no tool or user names leak into the file (check anonymity anyway,
-  `SKILL.md`, Anonymity).
+  as the skill's Anonymity section says).
 
 **In the `.tex`:** a `figure` environment placed with `[t]`, `\centering`, the PDF included at `width=\linewidth`,
 a caption, a `\label{fig:...}`, and a `% Source:` comment above it naming the result file and the plotting code file.
@@ -114,7 +114,7 @@ patching.
 
 ## 6. Delivery format for a figure
 
-Use the paragraph delivery format from `SKILL.md`, adapted:
+Use the skill's paragraph delivery format, adapted:
 
 1. **Job and position**: the claim the figure supports and the sentence that first cites it.
 2. **In plain words**: what the figure shows, with one everyday analogy.
