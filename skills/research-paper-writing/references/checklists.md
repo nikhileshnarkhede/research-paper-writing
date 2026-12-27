@@ -67,6 +67,7 @@ accurately; presented logically; nothing that could look manipulated. Minor, but
 colours, font sizes, and whether an item belongs in the main text or in the supplement.
 So: axes, units and sample sizes are on the figure; the same number reads the same in the figure, the table and the
 text; where only some runs or examples are shown, say how they were chosen.
+How to plan, draw and check figures (plots from result files, TikZ diagrams): `references/figures.md`.
 
 ## Discussion, limitations, broader impact
 Discussion synthesises across results and gives actionable recommendations. Limitations list every assumption and

@@ -56,6 +56,8 @@ desk-rejected within a day. The causes were knowable in advance: product-specifi
   baselines +9 -> +3). Concerns are near-universal; rejection depends on SEVERITY and whether they are RESOLVED.
 
 ## 4. Desk-reject gate (every item must pass before submission)
+(Written for TMLR. For another venue, replace the TMLR-specific items with the venue profile's, as
+`references/venues.md`, section 3, says.)
 1. AI-use disclosure footnote on page 1 (mandatory); ideas and claims human-sourced; author can defend every line
    orally (editors may interview authors).
 2. Unmodified TMLR style, fully anonymized, no links to named versions.
