@@ -79,7 +79,7 @@ the other.
 
 **Then the drawing**, in TikZ by default:
 
-- Keep it in its own file (`figures/fig_pipeline.tex`) and `\input` it, or build it with the `standalone` class
+- Keep it in its own file in the figures folder and `\input` it, or build it with the `standalone` class
   into a PDF, which also keeps arXiv builds simple.
 - Use named nodes and relative positioning (`positioning` library, `right=of a`), one style per kind of element (input,
   process, output, decision), and at most three or four colours with a meaning the caption or the text explains.

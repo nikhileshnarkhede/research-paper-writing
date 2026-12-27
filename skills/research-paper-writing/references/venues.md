@@ -11,7 +11,7 @@ claim discipline, figures and peer-review guidance do not change with the venue;
 2. If the user gives their own template (a folder or archive, a class or style file, a template `.tex`, author guidelines or
    a call for papers), build a profile from it (section 2).
 3. If the user names no venue and gives no template, use TMLR and say so in one line.
-4. Save the profile beside the paper (for example `venue-profile.md`, or the paper's project notes) and show it to the
+4. Save the profile beside the paper (in its own notes file or the paper's project notes) and show it to the
    user before drafting. Every field carries its source and the date it was read.
 
 ## 2. Build a profile from the user's template
